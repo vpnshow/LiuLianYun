@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂榴莲云(LiuLianYun)**
 >
-> [访问官网](https://eoht.net/serve/airport/liulianyun) · [查看套餐与优惠码](https://eoht.net/serve/airport/liulianyun#liulianyun-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/liulianyun#liulianyun-speed-test) · [查看解锁图](https://eoht.net/serve/airport/liulianyun#liulianyun-unlock-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/liulianyun" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/liulianyun#liulianyun-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/liulianyun#liulianyun-speed-test) · [查看解锁图](https://eoht.net/serve/airport/liulianyun#liulianyun-unlock-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：轻享包 ¥24/月、140GB/月；年付特惠版 ¥96/年、60GB/月，需一次支付全年费用，流量为每月额度。
 > - **使用与套餐**：通用订阅可导入兼容客户端，套餐标注不限设备数量、不限速；目前只有周期订阅，**没有不限时流量包**，需在所购周期内使用。
